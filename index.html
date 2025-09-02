@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./font.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/primeicons@6.0.1/primeicons.css">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <main class="h-full w-full">
+        <div class="h-full w-full bg-gray-200 flex flex-col justify-start items-center gap-5">
+            <div class="w-full h-[7%] bg-white shadow-md flex flex-row items-center justify-between px-[1rem]">
+                <div>سارا صنعتی</div>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            <div
+                class="w-[90%] h-[10%] bg-[#efd6e1c0] shadow-md flex flex-row items-center justify-between px-[1rem] rounded-lg text-[#4B4B4B] px-[5rem]">
+                <div class="flex flex-col items-center justify-start gap-4">
+                    <div class="flex-flex-row items-center justify-center gap-4">
+                        <i class="pi pi-money-bill"></i>
+                        <span>کل پول</span>
+                    </div>
+                    <div class="flex-flex-row items-center justify-center gap-5">
+                        <span id="totalAmount">0</span>
+                        <span>تومان</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center justify-start gap-4">
+                    <div class="flex-flex-row items-center justify-center gap-5">
+                        <i class="pi pi-upload"></i>
+                        <span>پول خرج شده</span>
+                    </div>
+                    <div class="flex-flex-row items-center justify-center gap-4">
+                        <span id="spentAmount">0</span>
+                        <span>تومان</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center justify-start gap-4">
+                    <div class="flex-flex-row items-center justify-center gap-5">
+                        <i class="pi pi-wallet"></i>
+                        <span>مقدار باقی مانده</span>
+                    </div>
+                    <div class="flex-flex-row items-center justify-center gap-4">
+                        <span id="remainingAmount">0</span>
+                        <span>تومان</span>
+                    </div>
+                </div>
+            </div>
+            <div class="w-[90%] h-[75%] flex flex-row items-center justify-center gap-8 ">
+                <div class="w-[50%] h-full bg-white rounded-lg shadow-md flex flex-col items-center justify-between">
+                    <div
+                        class="w-full py-5 px-4 rounded-t-lg flex flex-row items-center justify-start gap-3 bg-[#efd6e171]">
+                        <i class="pi pi-list"></i>
+                        <span>لیست مخارج</span>
+                    </div>
+                    <div class="flex flex-col w-full h-[89%] rounded-b-lg">
+                        <div class="flex flex-col items-center justify-center gap-3 w-full" style="overflow-y: auto;"
+                            id="expensesList">
+                        </div>
+                        <!-- <div class="w-full h-full flex flex-col items-center justify-center gap-5" id="emptyList">
+                            <i class="pi pi-trash text-[#df689bc0] text-center" style="width: 10rem;"></i>
+                            <span class="font-size-h3 font-weight-medium">ایتمی وجود ندارد!</span>
+                        </div> -->
+                    </div>
+                </div>
+                <div class="w-[50%] h-full  flex flex-col items-center justify-center gap-8">
+                    <div class="bg-white rounded-lg w-full h-[45%] shadow-md flex flex-col items-center justify-start">
+                        <div
+                            class="w-full py-5 px-4 rounded-t-lg flex flex-row items-center justify-start gap-3 bg-[#efd6e171]">
+                            <i class="pi pi-download"></i>
+                            <span>ورودی</span>
+                        </div>
+                        <div class="w-full flex flex-col">
+                            <div class="p-5 flex flex-col gap-5">
+                                <div class="flex flex-row gap-4 w-full items-center justify-center text-[#4B4B4B]">
+                                    <span class="w-[15%]">مبلغ ورودی:</span>
+                                    <input type="number" id="incomeInput"
+                                        class="flex-1 border-2 rounded-md p-2 text-left">
+                                    <button class="w-[15%] p-2 bg-[#eeb2ccd8] border-2 border-[#eeb2ccd8] rounded-lg "
+                                        id="incomeBtn" onclick="addIncome()">وارد
+                                        کردن</button>
+                                    <button class="w-[15%] p-2 text-[#eeb2ccd8] border-2 border-[#eeb2ccd8] rounded-lg"
+                                        id="incomeListBtn">لیست ورودی</button>
+                                </div>
+                            </div>
+                            <hr class="border-dashed border-[#efd6e171] border-2 px-[1rem]" />
+                            <div class="flex flex-row items-center justify-center gap-3 p-5">
+                                <i class="pi pi-bolt text-[#df689bc0]"></i>
+                                <div class="flex flex-row items-center justify-center gap-4">
+                                    <span>کل مبلغ کیف پول شما</span>
+                                    <div
+                                        class="flex flex-row items-center justify-center gap-2 bg-[#efd6e171] p-2 rounded-lg">
+                                        <span id="wallet">0</span>
+                                        <span>تومان</span>
+                                    </div>
+                                    <span>است.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg w-full h-[55%] shadow-md flex flex-col items-center justify-start">
+                        <div
+                            class="w-full py-5 px-4 rounded-t-lg flex flex-row items-center justify-start gap-3 bg-[#efd6e171]">
+                            <i class="pi pi-upload"></i>
+                            <span>خروجی</span>
+                        </div>
+                        <div class="w-full flex flex-row p-3">
+                            <div
+                                class="flex flex-col gap-5 w-[50%] h-full border-dashed border-[#efd6e171] border-l-4 p-4">
+                                <div class="flex flex-col gap-4 w-full items-center justify-center text-[#4B4B4B] ">
+                                    <span class="w-full">عنوان:</span>
+                                    <input type="text" id="expenseTitle" class="w-full border-2 rounded-md p-2">
+                                </div>
+                                <div class="flex flex-col gap-4 w-full items-center justify-start text-[#4B4B4B]">
+                                    <span class="w-full">مبلغ خرج شده:</span>
+                                    <input type="number" id="expenseInput"
+                                        class="w-full border-2 rounded-md p-2 text-left">
+                                </div>
+                                <button class="w-full p-3 bg-[#efd6e1c0] rounded-lg" id="Btn"
+                                    onclick="addExpense()">وارد
+                                    کردن</button>
+                            </div>
+
+                            <div class="flex flex-row items-center justify-center gap-3 w-full p-5">
+                                <i class="pi pi-bolt text-[#df689bc0]"></i>
+                                <div class="flex flex-row items-center justify-center gap-4">
+                                    <span>با اضافه کردن یک خروجی از مبلغ کل حساب شما کم میشود و خرج شما وارد لیست مخارج
+                                        میشود.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Dialog for editing -->
+        <div id="editDialog" class="dialog">
+            <h2 class="text-lg font-bold mb-4">ویرایش آیتم</h2>
+            <form id="editForm">
+                <input type="hidden" id="editId">
+                <div class="mb-4">
+                    <label class="block text-sm font-medium">نام</label>
+                    <input type="text" id="editName" class="w-full p-2 border rounded">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm font-medium">قیمت (تومان)</label>
+                    <input type="text" id="editPrice" class="w-full p-2 border rounded">
+                </div>
+                <div class="flex justify-end gap-4">
+                    <button type="button" onclick="closeDialog()" class="px-4 py-2 bg-gray-300 rounded">لغو</button>
+                    <button type="submit" class="px-4 py-2 bg-[#df689bc0] text-white rounded">ذخیره</button>
+                </div>
+            </form>
+        </div>
+        <div id="editDialogOverlay" class="dialog-overlay"></div>
+
+        <!-- Dialog for deleting -->
+        <div id="deleteDialog" class="dialog">
+            <h2 class="text-lg font-bold mb-4">حذف آیتم</h2>
+            <span>آیا از حذف این مقدار اطمینان دارید؟</span>
+            <div class="flex justify-end gap-4">
+                <button type="button" onclick="closeDialog()" class="px-4 py-2 bg-gray-300 rounded">لغو</button>
+                <button type="submit" class="px-4 py-2 bg-[#df689bc0] text-white rounded" onclick="deleteItem()">حذف</button>
+            </div>
+        </div>
+        <div id="deleteDialogOverlay" class="dialog-overlay"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

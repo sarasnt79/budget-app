@@ -1,0 +1,146 @@
+@import './font.css';
+@import "./../fonts/estedad/estedadfanum.css";
+
+
+* {
+    font-style: normal;
+    line-height: normal;
+    font-family: Estedad, Tahoma;
+}
+
+
+body {
+    height: 100vh;
+    width: 100vw;
+    padding: 0;
+    margin: 0;
+    direction: rtl;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+}
+
+
+::-webkit-scrollbar {
+    width: 5px;
+    /* یا height برای اسکرول افقی */
+    height: 5px;
+}
+
+/* زمینه (پس‌زمینه‌ی اسکرول) */
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+/* خود اسکرول‌بار (دسته‌ای که جابجا می‌کنی) */
+::-webkit-scrollbar-thumb {
+    background: #b1b1b1;
+    border-radius: 10px;
+}
+
+/* وقتی موس روش میاد */
+::-webkit-scrollbar-thumb:hover {
+    background: #797878;
+}
+
+
+
+/* *********************************************************************************************************************************** */
+/* toggle button */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The slider */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+input:checked+.slider {
+    background-color: #f3b6d0c0;
+}
+
+input:focus+.slider {
+    box-shadow: 0 0 1px #f3b6d0c0;
+    /* background-color: #ecb0caf6; */
+}
+
+input:checked+.slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+
+
+
+.dialog {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.dialog-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.dialog.active,
+.dialog-overlay.active {
+    display: block;
+}

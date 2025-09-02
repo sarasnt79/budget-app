@@ -1,0 +1,83 @@
+@import "./../fonts/estedad/estedadfanum.css";
+
+.font-estedad{
+    font-style: normal;
+    line-height: normal;
+    font-family: Estedad, Tahoma;
+  } 
+
+  .line-height-28px{
+    line-height: 28px !important;
+  }
+  
+  .font-weight-light{
+    font-weight: 300;
+    /* color: #eeb2ccd8; */
+  }
+
+  .font-weight-regular{
+    font-weight: 400;
+  }
+
+  .font-weight-medium{
+    font-weight: 500;
+  }
+
+  .font-weight-semibold{
+    font-weight: 600;
+  }
+
+  .font-weight-bold{
+    font-weight: 700;
+  }
+
+  .font-size-xsmall{
+    font-size: 10px;
+  }
+
+  .font-size-small{
+    font-size: 12px;
+  }
+
+  .font-size-large{
+    font-size: 13px;
+  }
+
+  .font-size-body{
+    font-size: 14px;
+    line-height: 24px !important;
+  }
+
+  .font-size-base{
+    font-size: 16px;
+    line-height: 28px !important;
+  }
+
+  .font-size-lg{
+    font-size: 18px;
+    line-height: 28px !important;
+  }
+
+  .font-size-h6{
+    font-size: 18px;
+  }
+
+  .font-size-h5{
+    font-size: 20px;
+  }
+
+  .font-size-h4{
+    font-size: 24px;
+  }
+
+  .font-size-h3{
+    font-size: 28px;
+  }
+
+  .font-size-h2{
+    font-size: 32px;  
+  }
+
+  .font-size-h1{
+    font-size: 40px;
+  }

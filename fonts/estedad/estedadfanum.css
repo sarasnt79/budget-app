@@ -1,0 +1,79 @@
+﻿@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: bold;
+	src: url('./webfonts/statics/FD/Estedad-FD-Bold.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-Bold.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-Bold.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-Bold.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: 100;
+	src: url('./webfonts/statics/FD/Estedad-FD-Thin.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-Thin.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-Thin.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-Thin.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: 300;
+	src: url('./webfonts/statics/FD/Estedad-FD-Light.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-Light.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-Light.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-Light.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: normal;
+	src: url('./webfonts/statics/FD/Estedad-FD-Regular.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-Regular.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-Regular.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-Regular.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: 500;
+	src: url('./webfonts/statics/FD/Estedad-FD-Medium.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-Medium.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-Medium.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-Medium.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: 800;
+	src: url('./webfonts/statics/FD/Estedad-FD-ExtraBold.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-ExtraBold.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-ExtraBold.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: 900;
+	src: url('./webfonts/statics/FD/Estedad-FD-Black.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-Black.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-Black.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-Black.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Estedad;
+	font-style: normal;
+	font-weight: 950;	
+	src: url('./webfonts/statics/FD/Estedad-FD-ExtraLight.eot');
+	src: url('./webfonts/statics/FD/Estedad-FD-ExtraLight.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('./webfonts/statics/FD/Estedad-FD-ExtraLight.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('./ttf/FD/Estedad-FD-ExtraLight.ttf') format('truetype');
+}
